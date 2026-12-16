@@ -24,12 +24,12 @@
 git clone https://github.com/edithatogo/ecosystem-docs.git
 cd ecosystem-docs
 
-# Install dependencies
+# Use Node.js 24.24.0 (CI) and pnpm 12.29.0
 cd docs/astro-site
-npm install
+corepack pnpm install --frozen-lockfile
 
 # Start local development server
-npm run dev
+corepack pnpm dev
 ```
 
 ## Technology
@@ -38,7 +38,6 @@ This site is built with:
 - **[Astro](https://astro.build)** — Static site generation
 - **[Starlight](https://starlight.astro.build)** — Documentation theme
 - **[MDX](https://mdxjs.com)** — Content with JSX components
-- **[starlight-polyglot](https://github.com/edithatogo/starlight-polyglot)** — Multi-language API docs
 - **[GitHub Pages](https://pages.github.com)** — Hosting
 
 ## Contributing

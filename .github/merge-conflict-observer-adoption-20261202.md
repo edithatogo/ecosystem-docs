@@ -1,4 +1,6 @@
-# Source-only merge-conflict observer adoption
+# Merge-conflict observer adoption and CI repair
+
+The original source-only preparation below is retained as historical evidence. The CI repair section dated 17 December 2026 supersedes its scope and validation limits for the current candidate.
 
 ## Proposed scope
 
@@ -64,3 +66,16 @@ No installation on a user computer or upstream fork is implied.
 - [conductor/tracks.md](https://github.com/edithatogo/ecosystem-docs/blob/691891f0220e62c9e79b945f7e45c03ad0dab7e3/conductor/tracks.md)
 - [docs/astro-site/src/content/docs/guides/contributing.mdx](https://github.com/edithatogo/ecosystem-docs/blob/691891f0220e62c9e79b945f7e45c03ad0dab7e3/docs/astro-site/src/content/docs/guides/contributing.mdx)
 - [.github/pull_request_template.md](https://github.com/edithatogo/ecosystem-docs/blob/691891f0220e62c9e79b945f7e45c03ad0dab7e3/.github/pull_request_template.md)
+
+## CI repair — 17 December 2026
+
+The failed deployment exposed an absent lockfile and package-manager version, followed by configuration, component and link errors. This candidate repairs the existing Track 1–4 site and build prerequisites alongside the observer. It does not complete Track 5 or quality-frontier issue #2.
+
+- Pin Node 24.24.0 and pnpm 12.29.0 in CI; retain frozen lockfile installation and add the Astro check.
+- Generate a real pnpm lockfile with exact direct dependencies. Keep the compatible MDX 8.1.6 peer set and css-what 8.1.0 security fix explicit in workspace overrides.
+- Remove the unused developer-machine file dependency, configure the content collection and TypeScript checks, and correct logo, social, badge and component configuration.
+- Correct the site-base internal links and Conductor destination. Keep the separate Starlight Polyglot project page.
+
+Actual local validation on the final dependency and source candidate passed: frozen installation; peer validation; production audit with zero vulnerabilities; Astro check with zero errors, warnings or hints; production build of 10 pages; Pagefind indexing; all internal links; actionlint 1.7.12 for the documentation and observer workflows; and whitespace checks. The companion JSON records lock and package hashes. The original observer source pin, permissions and bounded behavior remain unchanged.
+
+PRs #5, #7 and #10 were rechecked and claim no files in this repair. Their separate configuration, offline provisioning and privacy work remains with those PRs. Hosted checks on the published head and actual deployment are still pending. No local build is recorded as a successful GitHub Pages deployment.

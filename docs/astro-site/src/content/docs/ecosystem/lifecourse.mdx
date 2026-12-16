@@ -13,12 +13,12 @@ import { CardGrid, Card } from '@astrojs/starlight/components';
 </p>
 
 <div class="project-badges">
-  <Badge text="Python" variant="accent"/>
-  <Badge text="Microsimulation" variant="accent"/>
-  <Badge text="Health Economics" variant="accent"/>
-  <Badge text="State-Transition" variant="accent"/>
-  <Badge text="Agent-Based" variant="accent"/>
-  <Badge text="MIT License" variant="accent"/>
+  <Badge text="Python" variant="note"/>
+  <Badge text="Microsimulation" variant="note"/>
+  <Badge text="Health Economics" variant="note"/>
+  <Badge text="State-Transition" variant="note"/>
+  <Badge text="Agent-Based" variant="note"/>
+  <Badge text="MIT License" variant="note"/>
 </div>
 
 **Lifecourse** is a Python microsimulation engine for modelling individual patient trajectories across a full lifetime horizon. It supports multiple simulation paradigms — **state-transition (Markov) models**, **discrete-event simulation (DES)**, and **agent-based modelling (ABM)** — all within a unified, modular framework.
@@ -123,9 +123,9 @@ print(f"ICER: ${results.icer():.2f}/QALY")
 
 ## Related Ecosystem Projects
 
-- **[Innovate](/ecosystem/innovate/)** — Use Innovate diffusion models to forecast treatment adoption rates for lifecourse model inputs
-- **[Voiage](/ecosystem/voiage/)** — Apply VOI analysis to lifecourse model outputs to determine the value of further research
-- **[Mars](/ecosystem/mars/)** — Preprocess real-world data time series with Mars for lifecourse model parameterisation
+- **[Innovate](/ecosystem-docs/ecosystem/innovate/)** — Use Innovate diffusion models to forecast treatment adoption rates for lifecourse model inputs
+- **[Voiage](/ecosystem-docs/ecosystem/voiage/)** — Apply VOI analysis to lifecourse model outputs to determine the value of further research
+- **[Mars](/ecosystem-docs/ecosystem/mars/)** — Preprocess real-world data time series with Mars for lifecourse model parameterisation
   <li><strong>Multiple Simulation Paradigms</strong> — State-transition (Markov/microsimulation), discrete-event (DES), and agent-based (ABM) modelling in a single consistent framework.</li>
   <li><strong>Individual Patient Simulation</strong> — Track full patient histories with time-varying covariates, competing risks, and event-dependent transitions.</li>
   <li><strong>Flexible State Spaces</strong> — Define health states, disease stages, and absorbing states with arbitrary transition rules and time dependencies.</li>
