@@ -3,6 +3,10 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
+  "packageManager": "pnpm@12.29.0",
+  "engines": {
+    "node": ">=22.23.4"
+  },
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
@@ -10,12 +14,12 @@
     "check": "astro check"
   },
   "dependencies": {
-    "@astrojs/starlight": "latest",
-    "@astrojs/check": "latest",
-    "astro": "latest",
-    "starlight-links-validator": "latest",
-    "starlight-llms-txt": "latest",
-    "@edithatogo/starlight-polyglot": "file:/Users/doughnut/GitHub/starlight-polyglot/packages/starlight-polyglot",
-    "typescript": "latest"
+    "@astrojs/starlight": "0.43.3",
+    "@astrojs/check": "0.9.12",
+    "@astrojs/markdown-remark": "7.4.0",
+    "astro": "7.5.2",
+    "starlight-links-validator": "0.27.2",
+    "starlight-llms-txt": "0.12.0",
+    "typescript": "6.0.3"
   }
 }

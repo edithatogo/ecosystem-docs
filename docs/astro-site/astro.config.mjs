@@ -2,7 +2,6 @@ import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 import starlightLinksValidator from 'starlight-links-validator';
 import starlightLlmsTxt from 'starlight-llms-txt';
-import polyglot from 'starlight-polyglot';
 
 export default defineConfig({
   site: 'https://edithatogo.github.io',
@@ -18,13 +17,13 @@ export default defineConfig({
       favicon: '/favicon.svg',
 
       logo: {
-        source: '/img/ecosystem-logo.svg',
+        src: './public/img/ecosystem-logo.svg',
         replacesTitle: false,
       },
 
-      social: {
-        github: 'https://github.com/edithatogo',
-      },
+      social: [
+        { icon: 'github', label: 'GitHub', href: 'https://github.com/edithatogo' },
+      ],
 
       editLink: {
         baseUrl:

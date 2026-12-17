@@ -4,6 +4,7 @@ docs/astro-site/.pnpm-store/
 
 # Build output
 docs/astro-site/dist/
+docs/astro-site/.astro/
 
 # Environment
 .env
