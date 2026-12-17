@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "date": "2026-12-17",
+  "timezone": "Australia/Brisbane",
+  "input_head": "220dbd0f7b4507a3172daea55d8f973706b8e22d",
+  "node": "24.24.0",
+  "pnpm": "12.29.0",
+  "lock_sha256": "2b0767d1f20e7f1943990e4124f4bb4f732361180cadfebb71a84eb82e4abad2",
+  "package_sha256": "6d776b23a12d4924cd6354856a89e8530369c2165ad588cee2fa38f4f34bafc5",
+  "frozen_install": "passed",
+  "peer_check": "passed",
+  "production_audit": {
+    "vulnerabilities": {
+      "info": 0,
+      "low": 0,
+      "moderate": 0,
+      "high": 0,
+      "critical": 0
+    },
+    "dependencies": 443,
+    "devDependencies": 0,
+    "optionalDependencies": 131,
+    "totalDependencies": 574
+  },
+  "astro_check": {
+    "errors": 0,
+    "warnings": 0,
+    "hints": 0
+  },
+  "build": {
+    "pages": 10,
+    "pagefind": "passed",
+    "internal_links": "all-valid"
+  },
+  "actionlint": "1.7.12-passed",
+  "git_diff_check": "passed",
+  "hosted_checks": "pending-new-head",
+  "deployment": "not-yet-observed"
+}
